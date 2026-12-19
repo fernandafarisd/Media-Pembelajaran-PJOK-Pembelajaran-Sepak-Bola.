@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Media Pembelajaran PJOK — Sepak Bola</title>
+<style>
+:root{--navy:#123047;--green:#16845b;--mint:#e9f7f0;--ink:#20313d;--muted:#61727d;--paper:#f5f8fa;--gold:#f2b84b}
+*{box-sizing:border-box}body{margin:0;font-family:Arial,Helvetica,sans-serif;background:var(--paper);color:var(--ink);line-height:1.6}
+header{background:linear-gradient(120deg,#123047,#16845b);color:white;padding:30px 20px 38px}
+.wrap{max-width:1000px;margin:auto}.top{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.brand{font-weight:700;letter-spacing:.5px}.tag{background:#ffffff22;border:1px solid #ffffff55;padding:6px 12px;border-radius:30px;font-size:.85rem}
+h1{font-size:clamp(2rem,5vw,3.2rem);line-height:1.1;margin:28px 0 10px}header p{max-width:650px;color:#e3f4ec;margin:0}
+nav{display:flex;gap:8px;flex-wrap:wrap;margin-top:-19px;padding:0 16px;position:relative}
+nav a{background:white;color:var(--navy);text-decoration:none;padding:10px 15px;border-radius:10px;box-shadow:0 4px 14px #102c3b18;font-weight:700;font-size:.9rem}
+main{max-width:1000px;margin:25px auto;padding:0 16px}.hero-grid{display:grid;grid-template-columns:1.4fr 1fr;gap:16px}
+.card{background:white;border:1px solid #e3eaee;border-radius:16px;padding:20px;box-shadow:0 5px 18px #17374a0a;margin-bottom:16px}
+h2{color:var(--navy);margin:0 0 12px;font-size:1.35rem}h3{color:var(--green);margin:15px 0 6px}
+.kicker{color:var(--green);font-weight:700;text-transform:uppercase;font-size:.75rem;letter-spacing:1px}
+.goal{background:var(--mint);border-left:4px solid var(--green);padding:13px;border-radius:8px}
+ul{padding-left:22px}.skill-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+.skill{background:#f7fafb;border:1px solid #e7eef1;border-radius:12px;padding:14px}.skill b{color:var(--navy)}
+.field{background:linear-gradient(145deg,#dff2e7,#c6e6d4);border-radius:14px;padding:16px;text-align:center}
+.field svg{max-width:100%;height:auto}.btn{border:0;background:var(--green);color:white;padding:11px 16px;border-radius:9px;font-weight:700;cursor:pointer}
+.btn:hover{filter:brightness(.94)}.secondary{background:var(--navy)}
+.question{padding:14px 0;border-bottom:1px solid #edf1f3}.question:last-child{border:0}
+.option{display:block;margin:7px 0;padding:9px 11px;border:1px solid #dce6e9;border-radius:8px;cursor:pointer}
+.option:has(input:checked){border-color:var(--green);background:var(--mint)}
+#result{font-weight:700;margin-top:14px}.small{font-size:.9rem;color:var(--muted)}
+footer{text-align:center;padding:25px;color:var(--muted);font-size:.85rem}
+@media(max-width:700px){.hero-grid,.skill-grid{grid-template-columns:1fr}header{padding-top:22px}nav{margin-top:-14px}nav a{font-size:.82rem;padding:9px 11px}}
+</style>
+</head>
+<body>
+<header>
+ <div class="wrap">
+  <div class="top"><div class="brand">⚽ PJOK DIGITAL CLASS</div><span class="tag">Kelas VIII SMP · Fase D</span></div>
+  <h1>Belajar Sepak Bola<br>Aktif, Sehat, Sportif</h1>
+  <p>Media pembelajaran interaktif Pendidikan Jasmani, Olahraga, dan Kesehatan. Pelajari konsep dasar, kenali teknik, lalu uji pemahamanmu.</p>
+ </div>
+</header>
+<nav class="wrap">
+ <a href="#tujuan">Tujuan</a><a href="#materi">Materi</a><a href="#praktik">Praktik</a><a href="#kuis">Kuis</a>
+</nav>
+<main>
+ <section class="hero-grid" id="tujuan">
+  <div class="card">
+   <div class="kicker">Mulai belajar</div><h2>Tujuan Pembelajaran</h2>
+   <p>Setelah mengikuti pembelajaran, peserta didik diharapkan mampu:</p>
+   <ul><li>Menjelaskan pengertian dan tujuan permainan sepak bola.</li><li>Mengidentifikasi teknik dasar passing, controlling, dribbling, dan shooting.</li><li>Mempraktikkan gerak dasar dengan memperhatikan keselamatan.</li><li>Menunjukkan kerja sama, disiplin, tanggung jawab, dan sportivitas.</li></ul>
+  </div>
+  <div class="card">
+   <div class="kicker">Peta lapangan</div><h2>Kenali Area Permainan</h2>
+   <div class="field">
+    <svg viewBox="0 0 340 205" role="img" aria-label="Ilustrasi lapangan sepak bola">
+     <rect x="8" y="8" width="324" height="189" rx="3" fill="#69b989" stroke="#fff" stroke-width="3"/>
+     <path d="M170 8V197 M8 102H332" stroke="white" stroke-width="2" fill="none"/>
+     <circle cx="170" cy="102" r="29" fill="none" stroke="white" stroke-width="2"/>
+     <rect x="8" y="55" width="45" height="94" fill="none" stroke="white" stroke-width="2"/>
+     <rect x="287" y="55" width="45" height="94" fill="none" stroke="white" stroke-width="2"/>
+     <rect x="8" y="78" width="14" height="48" fill="none" stroke="white" stroke-width="2"/>
+     <rect x="318" y="78" width="14" height="48" fill="none" stroke="white" stroke-width="2"/>
+     <circle cx="170" cy="102" r="3" fill="white"/>
+    </svg>
+   </div><p class="small">Ilustrasi sederhana lapangan. Permainan dilakukan sesuai ukuran dan fasilitas yang tersedia di sekolah.</p>
+  </div>
+ </section>
+ <section class="card" id="materi">
+  <div class="kicker">Materi inti</div><h2>Teknik Dasar Sepak Bola</h2>
+  <div class="skill-grid">
+   <div class="skill"><b>1. Passing (mengoper)</b><p>Mengirim bola kepada teman. Gunakan kaki bagian dalam untuk operan pendek yang lebih terarah. Arahkan badan ke sasaran dan ayunkan kaki secara terkontrol.</p></div>
+   <div class="skill"><b>2. Controlling (mengontrol)</b><p>Menerima dan menguasai bola. Perhatikan arah datangnya bola, rilekskan bagian kaki yang digunakan, lalu dekatkan bola agar mudah dimainkan.</p></div>
+   <div class="skill"><b>3. Dribbling (menggiring)</b><p>Membawa bola sambil bergerak. Sentuh bola dengan ringan menggunakan kaki bagian dalam atau luar dan jaga bola tetap dalam jangkauan.</p></div>
+   <div class="skill"><b>4. Shooting (menembak)</b><p>Mengarahkan bola ke gawang. Perhatikan sasaran, letakkan kaki tumpu di samping bola, lalu lakukan tendangan secara terkontrol.</p></div>
+  </div>
+  <h3>Peraturan sederhana</h3>
+  <ul><li>Setiap tim berusaha mencetak gol ke gawang lawan.</li><li>Pemain selain penjaga gawang tidak boleh sengaja memainkan bola dengan tangan atau lengan.</li><li>Hindari kontak fisik berbahaya dan patuhi keputusan wasit.</li><li>Hormati teman, lawan, dan guru selama kegiatan berlangsung.</li></ul>
+ </section>
+ <section class="card" id="praktik">
+  <div class="kicker">Ayo bergerak</div><h2>Aktivitas Praktik: Passing Berpasangan</h2>
+  <ol><li>Bentuk pasangan dengan jarak awal sekitar 3–5 meter.</li><li>Satu peserta mengoper bola menggunakan kaki bagian dalam.</li><li>Pasangannya mengontrol bola, kemudian mengoper kembali.</li><li>Lakukan bergantian dan tingkatkan ketepatan secara bertahap.</li><li>Berikan umpan balik dengan bahasa yang sopan dan saling mendukung.</li></ol>
+  <div class="goal"><b>Keselamatan:</b> lakukan pemanasan terlebih dahulu, gunakan lapangan yang aman, periksa kondisi bola dan alas kaki, jaga jarak antarpasangan, serta hentikan aktivitas jika merasa tidak nyaman atau area latihan tidak aman.</div>
+  <h3>Tantangan permainan kecil</h3>
+  <p>Buat kelompok kecil. Pertahankan penguasaan bola melalui operan antarteman. Setiap anggota perlu mendapat kesempatan menyentuh bola. Fokus pada komunikasi, kerja sama, dan keputusan yang tepat—bukan hanya kemenangan.</p>
+ </section>
+ <section class="card" id="kuis">
+  <div class="kicker">Evaluasi mandiri</div><h2>Kuis Pemahaman</h2>
+  <p class="small">Pilih satu jawaban yang paling tepat untuk setiap soal, lalu tekan tombol periksa.</p>
+  <form id="quiz">
+   <div class="question"><b>1. Teknik mengirim bola kepada teman disebut …</b>
+    <label class="option"><input type="radio" name="q1" value="a"> Controlling</label><label class="option"><input type="radio" name="q1" value="b"> Passing</label><label class="option"><input type="radio" name="q1" value="c"> Shooting</label></div>
+   <div class="question"><b>2. Tujuan utama controlling adalah …</b>
+    <label class="option"><input type="radio" name="q2" value="a"> Menguasai bola saat menerima</label><label class="option"><input type="radio" name="q2" value="b"> Mencetak gol dari jauh</label><label class="option"><input type="radio" name="q2" value="c"> Menghentikan permainan</label></div>
+   <div class="question"><b>3. Sikap yang tepat ketika teman melakukan kesalahan adalah …</b>
+    <label class="option"><input type="radio" name="q3" value="a"> Mengejeknya</label><label class="option"><input type="radio" name="q3" value="b"> Menyalahkannya di depan kelompok</label><label class="option"><input type="radio" name="q3" value="c"> Memberi dukungan dan masukan dengan sopan</label></div>
+   <div class="question"><b>4. Sebelum melakukan aktivitas permainan, peserta didik perlu …</b>
+    <label class="option"><input type="radio" name="q4" value="a"> Langsung bermain dengan intensitas tinggi</label><label class="option"><input type="radio" name="q4" value="b"> Melakukan pemanasan dan memeriksa area</label><label class="option"><input type="radio" name="q4" value="c"> Mengabaikan instruksi guru</label></div>
+   <button class="btn" type="submit">Periksa Jawaban</button>
+   <button class="btn secondary" type="reset" id="reset">Ulangi</button>
+   <div id="result" aria-live="polite"></div>
+  </form>
+ </section>
+ <section class="card">
+  <h2>Refleksi</h2><p>Setelah belajar, pikirkan: teknik apa yang sudah kamu kuasai? Apa yang masih perlu dilatih? Bagaimana kamu membantu semua anggota kelompok agar dapat berpartisipasi?</p>
+  <p class="small">Catatan guru: guru dapat menggunakan praktik passing dan kuis ini sebagai bahan asesmen formatif, disertai observasi keterampilan, kerja sama, disiplin, dan sportivitas.</p>
+ </section>
+</main>
+<footer>Media Pembelajaran PJOK · Materi Sepak Bola · Dirancang untuk pembelajaran kelas VIII SMP</footer>
+<script>
+document.getElementById('quiz').addEventListener('submit',function(e){
+ e.preventDefault();const key={q1:'b',q2:'a',q3:'c',q4:'b'};let score=0,answered=0;
+ for(const q in key){const v=this.querySelector('input[name="'+q+'"]:checked');if(v){answered++;if(v.value===key[q])score++;}}
+ const out=document.getElementById('result');
+ if(answered<4){out.textContent='Jawab semua 4 soal terlebih dahulu. Saat ini terjawab '+answered+' soal.';return;}
+ out.textContent='Hasil: '+score+'/4 benar ('+(score*25)+'%). '+(score===4?'Bagus! Pertahankan pemahamanmu.':'Pelajari kembali materi, lalu coba lagi.');
+});
+document.getElementById('reset').addEventListener('click',()=>{document.getElementById('result').textContent='';});
+</script>
+</body>
+</html>
